@@ -1,1 +1,0 @@
-![Logo of the server with a screenshot behind it](https://imgur.com/eOwd2SW)
