@@ -1,9 +1,9 @@
-# Welcome to the Fanatica-2 wiki!
+# **Welcome to the Fanatica-2 wiki!**
 ![image](https://user-images.githubusercontent.com/83913081/231606116-c0351ce2-6da7-4ecd-b896-d6bcc77d4815.png)
 
 ## Mod Wikis
 
-### The following is a compiled list of the wikis for each major mod in this modpack. We will supply our own wikis for mods that don't have one to the best of our abilities
+The following is a compiled list of the wikis for each major mod in this modpack. We will supply our own wikis for mods that don't have one to the best of our abilities
 
 * [Botania](https://botaniamod.net/index.html)
 * [Create](https://create.fandom.com/wiki/Create_Mod_Wiki)
@@ -12,3 +12,26 @@
 * [Tetra](https://tetra.fandom.com/wiki/Tetra_(Minecraft_Mod)_Wiki)
 * [Twilight Forest](http://benimatic.com/tfwiki/index.php?title=Main_Page)
 * [Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
+
+***
+
+## How to Install it
+It is required to have [Curse Forge](https://download.curseforge.com/) installed
+
+1. Download the modpack zip on our [Curse forge page](https://www.curseforge.com/minecraft/modpacks/fanatica-2/files/4487191) 
+**OR** 
+Use the [Releases section](https://github.com/zderApfel/Fanatica-2/releases) here on Github
+
+2. With the ZIP file downloaded, **do not extract it**, open Curse Forge (If it's your first time using the application you will have to chose "Minecraft" to your games
+
+3. Click on "+Create Custom Profile" on the top section 
+
+4. Click on import and select the "Import" button 
+
+![Tardezinha do carpub](https://user-images.githubusercontent.com/83913081/231609151-43c48c15-1ea3-457c-941f-27f93073efc2.png)
+
+5. Hover your mouse pointer at the minecraft picture and click on play 
+
+6. **(additional RECOMMENDED step)** attribute 4-6gb of ram if possible
+
+
