@@ -1,4 +1,4 @@
-# **Welcome to the Fanatica-2 wiki!**
+# **Welcome to the Fanatica 2 wiki!**
 ![image](https://user-images.githubusercontent.com/83913081/231606116-c0351ce2-6da7-4ecd-b896-d6bcc77d4815.png)
 
 ## Mod Wikis
@@ -16,7 +16,7 @@ The following is a compiled list of the wikis for each major mod in this modpack
 ***
 
 ## How to Install it
-It is required to have [Curse Forge](https://download.curseforge.com/) installed
+It is recommended to have [Curse Forge](https://download.curseforge.com/) installed, as that's our preferred. But this modpack should work in your favorite launcher of choice
 
 1. Download the modpack zip on our [Curse forge page](https://www.curseforge.com/minecraft/modpacks/fanatica-2/files/4487191) 
 **OR** 
