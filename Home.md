@@ -25,6 +25,8 @@ Use the [Releases section](https://github.com/zderApfel/Fanatica-2/releases) her
 2. With the ZIP file downloaded, **do not extract it**, open Curse Forge (If it's your first time using the application you will have to chose "Minecraft" to your games
 
 3. Click on "+Create Custom Profile" on the top section 
+![image](https://user-images.githubusercontent.com/83913081/231610306-fc6a4857-800e-4c5f-8263-3044d32d1af5.png)
+
 
 4. Click on import and select the "Import" button 
 
