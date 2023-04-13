@@ -12,7 +12,7 @@
 
 3. It is important to abide by **[Discord Terms of Service](https://discord.com/terms)**, which are **strictly enforced** within this server.
 
-4. Any material featuring **pornographic, nude, or violent imagery is strictly prohibited**.
+4. Any material featuring **pornographic, [nude](https://upload.wikimedia.org/wikipedia/pt/7/73/Trollface.png), or violent imagery is strictly prohibited**.
 
 5. Please **avoid spamming the Github issues page** and refrain from using it as a platform to express grievances related to your Discord/server ban.
 
