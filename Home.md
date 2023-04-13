@@ -49,8 +49,6 @@ Use the [Releases section](https://github.com/zderApfel/Fanatica-2/releases) her
 
 ***
 
-***
-
 ## Useful Commands
 1. `/tpa [player name]` Let's you teleport to a player, the other player has to accept the request
 2. `/rtp` Teleports you to a random location (2 minute cooldown) 
