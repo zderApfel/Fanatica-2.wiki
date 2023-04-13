@@ -18,6 +18,6 @@
 
 _We also reserve the right to deviate from this, as it's just a basic set of guidelines. Just don't be a jerk_
 
-# Gameplay Tips
-1. DO NOT use an anvil to repair tools anymore 
-2. Don't use vanilla tools anymore. Learn to use **[Tetra](https://tetra.fandom.com/wiki/Tetra_(Minecraft_Mod)_Wiki)** and it will change your world it's really cool
+# Gameplay and Server Rules
+
+
