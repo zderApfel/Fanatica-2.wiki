@@ -41,4 +41,15 @@ Use the [Releases section](https://github.com/zderApfel/Fanatica-2/releases) her
 
 6. **(additional RECOMMENDED step)** attribute 4-6gb of ram if possible
 
+***
 
+## Useful Commands
+1. `/tpa [player name]` Let's you teleport to a player, the other player has to accept the request
+2. `/rtp` Teleports you to a random location (2 minute cooldown) 
+3. `/back` Teleports you back to your death coordinates (2 minute cooldown)
+
+***
+
+## Tips for first timers
+1. DO NOT use an anvil to repair tools anymore 
+2. Don't use vanilla tools anymore. Learn to use **[Tetra](https://tetra.fandom.com/wiki/Tetra_(Minecraft_Mod)_Wiki)** and it will change your world it's really cool
