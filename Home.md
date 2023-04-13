@@ -5,7 +5,7 @@
 
 The following is a compiled list of the wikis for each major mod in this modpack. We will supply our own wikis for mods that don't have one to the best of our abilities
 
-* [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+* [Aquaculture 2](https://github.com/TeamMetallurgy/Aquaculture/wiki)
 * [Botania](https://botaniamod.net/index.html)
 * [Create](https://create.fandom.com/wiki/Create_Mod_Wiki)
 * [Immersive Aircraft](https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft)
