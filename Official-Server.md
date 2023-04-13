@@ -18,6 +18,3 @@
 
 _We also reserve the right to deviate from this, as it's just a basic set of guidelines. Just don't be a jerk_
 
-# Gameplay and Server Rules
-
-
