@@ -3,7 +3,7 @@
 
 ## Mod Wikis
 
-**If you're looking for administrative mods like In Control! or FTBRanks, go [here](https://github.com/zderApfel/Fanatica-2/wiki/Admin-Mod-Wikis)**
+**If you're looking for server operator mods, go [here](https://github.com/zderApfel/Fanatica-2/wiki/Admin-Mod-Wikis)**
 
 The following is a compiled list of the wikis for each major mod in this modpack. We will supply our own wikis for mods that don't have one to the best of our abilities
 
