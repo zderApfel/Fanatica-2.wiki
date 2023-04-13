@@ -10,7 +10,7 @@
 
 2. We ask that all members refrain from challenging our administration and moderator decisions. **Our team's disciplinary measures are final**. Nevertheless, if you feel that our team has acted unjustly, please **reach out to ZafeHaven**, the server owner, **who will gladly entertain all appeals**.
 
-3. It is important to abide by **Discord's terms of service**, which are **strictly enforced** within this server.
+3. It is important to abide by **[Discord Terms of Service](https://discord.com/terms)**, which are **strictly enforced** within this server.
 
 4. Any material featuring **pornographic, nude, or violent imagery is strictly prohibited**.
 
