@@ -10,7 +10,7 @@ The following is a compiled list of the wikis for each major mod in this modpack
 * [Aquaculture 2](https://github.com/TeamMetallurgy/Aquaculture/wiki)
 * [Botania](https://botaniamod.net/index.html)
 * [Create](https://create.fandom.com/wiki/Create_Mod_Wiki)
-* [Hireable Villagers](https://www.curseforge.com/minecraft/mc-mods/recruits)
+* [Villager Recruits](https://www.curseforge.com/minecraft/mc-mods/recruits)
 * [Immersive Aircraft](https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft)
 * [Immersive Armors](https://www.curseforge.com/minecraft/mc-mods/immersive-armors)
 * [Tetra](https://tetra.fandom.com/wiki/Tetra_(Minecraft_Mod)_Wiki)
