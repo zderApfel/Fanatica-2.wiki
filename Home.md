@@ -25,25 +25,9 @@ The following is a compiled list of the wikis for each major mod in this modpack
 ## How to Install it
 It is recommended to have [Curse Forge](https://download.curseforge.com/) installed, as that's our preferred. But this modpack should work in your favorite launcher of choice
 
-1. Download the modpack zip on our [Curse forge page](https://www.curseforge.com/minecraft/modpacks/fanatica-2/files/4487191) 
-**OR** 
-Use the [Releases section](https://github.com/zderApfel/Fanatica-2/releases) here on Github
+1. Download the modpack through the Curseforge app
 
-2. With the ZIP file downloaded, **do not extract it**, open Curse Forge (If it's your first time using the application you will have to chose "Minecraft" to your games
-
-3. Click on "+Create Custom Profile" on the top section
-
-
-![sadasd](https://user-images.githubusercontent.com/83913081/231610454-eb5fe707-5768-4d26-9974-d3ca03cf18b2.png)
-
-
-4. Click on import and select the zip file
-
-![Tardezinha do carpub](https://user-images.githubusercontent.com/83913081/231609151-43c48c15-1ea3-457c-941f-27f93073efc2.png)
-
-5. Hover your mouse pointer at the minecraft picture and click on play 
-
-6. **(additional RECOMMENDED step)** attribute 4-6gb of ram if possible
+2. **(additional RECOMMENDED step)** attribute 4-6gb of ram if available
 
 ***
 
